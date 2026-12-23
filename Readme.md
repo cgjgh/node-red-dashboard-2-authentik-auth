@@ -30,3 +30,7 @@ The proxy provider will set the appropiate headers necessary for Dashboard 2.0 t
 
 ### Configuration
 Configuring Authentik is out of scope of this plugin and will not be covered here in the immediate future.
+
+## Zero-Config Alternative
+
+If you want secure remote access, per-page Dashboard 2.0 RBAC, and `msg._client.user` identity without setting up and maintaining an Authentik forward-auth proxy yourself, check out **[NR Connect](https://nr-connect.com/)** (`@nr-connect/node-red`) — a zero-config companion plugin for Node-RED and Dashboard 2.0.
